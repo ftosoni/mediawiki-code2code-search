@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Eduardoaddad",
 			"Felipe L. Ewald"
 		]
 	},
@@ -54,7 +55,7 @@
 	"data_archived_by_swh": "Dados arquivados pela <a href=\"https://www.softwareheritage.org/\" target=\"_blank\">Software Heritage</a>",
 	"footer_section_credits": "Créditos e Projeto",
 	"footer_section_resources": "Recursos",
-	"footer_section_source": "Fonte e Suporte",
+	"footer_section_source": "Fonte e suporte",
 	"footer_section_status": "Licença e status",
 	"footer_release_date": "Data do lançamento:",
 	"example_queries_label": "Experimente uma consulta de exemplo",
